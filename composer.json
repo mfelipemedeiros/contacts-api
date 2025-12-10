@@ -1,0 +1,12 @@
+{
+    "name": "bonumtec/contacts-api",
+    "description": "Simple contacts agenda API",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    }
+}
